@@ -1,0 +1,18 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--white);
+}
+
+body,
+input,
+button,
+textarea {
+    font-size: 16px;
+    letter-spacing: 0px;
+    line-height: 120%;
+}

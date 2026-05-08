@@ -1,0 +1,44 @@
+:root {
+    --white: #fff;
+
+    /* Black */
+    --black-100: #000000;
+    --black-200: #080808;
+    --black-300: #0d0d0d;
+    --black-400: #141414;
+    --black-500: #171414;
+    --black-600: #1f1f1f;
+    --black-700: #303030;
+    --black-800: #424240;
+    --black-900: #595754;
+
+    /* Gray */
+    --gray-100: #d6d6d6;
+    --gray-200: #d9d9d9;
+    --gray-300: #dbdbde;
+    --gray-400: #e6e6e6;
+    --gray-500: #f5f5f7;
+    --gray-600: #fafafc;
+
+    /* Red */
+    --red-100: #f54a33;
+    --red-200: #e6dbcf;
+    --red-300: #e8dbd1;
+    --red-400: #e8ded4;
+
+    /* Green */
+    --green: #7dbf99;
+
+    /* Blue */
+    --blue: #3057a3;
+
+    /* Yellow */
+    --yellow: #facf52;
+
+    /* Padding */
+    --p-container: 1.5rem;
+
+    @media (width >= 1366px) {
+        --p-container: 4.5rem;
+    }
+}
